@@ -218,10 +218,10 @@ its file path and test name.
 
 ```yaml
 - name: Verify architecture
-  uses: Aros-Team/architecture-verifier-action@v0.1.0 # pin a released tag or commit SHA
+  uses: Aros-Team/architecture-verifier-action@v0.2.0 # pin a released tag or commit SHA
   with:
     architecture-repository: your-org/architecture-template
-    architecture-ref: v0.1.0
+    architecture-ref: v0.2.0
     test-reports: |
       reports/pytest.xml
       reports/jest.json
@@ -283,10 +283,10 @@ jobs:
           name: test-reports
           path: reports/
       - name: Verify architecture
-        uses: Aros-Team/architecture-verifier-action@v0.1.0
+        uses: Aros-Team/architecture-verifier-action@v0.2.0
         with:
           architecture-repository: your-org/architecture-template
-          architecture-ref: v0.1.0
+          architecture-ref: v0.2.0
           test-reports: reports/**
           test-framework: auto
           fail-on: error
